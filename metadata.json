@@ -1,0 +1,6 @@
+{
+  "name": "Monolith",
+  "description": "Luxury black and silver battery pack charging tracker featuring EBL-300 spotlight telemetry, live 50W progress monitoring, and session logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

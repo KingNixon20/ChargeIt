@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_void">#FF050507</color>
+    <color name="carbon_base">#FF0A0A0D</color>
+    <color name="sterling_platinum">#FFE6E8ED</color>
+    <color name="brushed_silver">#FFC4C7CE</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
